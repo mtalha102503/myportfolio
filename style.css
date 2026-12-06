@@ -719,3 +719,82 @@ a.project-visual:hover { transform: scale(0.985); }
 @media (max-width: 640px) {
   .whatsapp-float { width: 52px; height: 52px; right: 1rem; bottom: 1rem; }
 }
+
+/* ---------- Hero role line (H1) ---------- */
+.h1-role {
+  display: block;
+  font-family: var(--mono);
+  font-size: clamp(0.8rem, 1.6vw, 1rem);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--lime);
+  margin-bottom: 1.2rem;
+}
+
+/* ---------- About years line ---------- */
+.about-years {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  color: var(--lime);
+  margin-top: 1.5rem;
+}
+
+/* ---------- Experience & Tools ---------- */
+.experience { padding: clamp(5rem, 10vw, 8rem) 0; }
+.exp-list { padding: 0 var(--pad); border-top: 1px solid var(--line); }
+.exp-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.exp-main h3 {
+  font-family: var(--display);
+  font-size: clamp(1.25rem, 2.6vw, 1.7rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+.exp-main p { color: var(--muted); font-size: 0.95rem; margin-top: 0.3rem; }
+.exp-tag {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  color: var(--lime);
+  margin-bottom: 0.4rem;
+}
+.exp-dates {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.tools { padding: 2.5rem var(--pad) 0; }
+.tools-label {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.22em;
+  color: var(--lime);
+  margin-bottom: 1rem;
+}
+.tools-chips { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.tools-chips span {
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--text);
+}
+.exp-cv { padding: 2.5rem var(--pad) 0; }
+@media (max-width: 640px) {
+  .exp-row { flex-direction: column; gap: 0.3rem; }
+}
