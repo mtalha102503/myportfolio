@@ -383,6 +383,13 @@ a.project-visual:hover { transform: scale(0.985); }
   padding: 0.35rem 0.7rem;
   border-radius: 999px;
 }
+.rg-bars { display: flex; flex-direction: column; gap: 0.55rem; width: 100%; }
+.rg-row { display: grid; grid-template-columns: 3.6rem 1fr 3.2rem; align-items: center; gap: 0.6rem; font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.14em; color: var(--muted); }
+.rg-track { height: 10px; background: rgba(255, 255, 255, 0.09); border-radius: 999px; overflow: hidden; }
+.rg-fill { display: block; height: 100%; border-radius: 999px; }
+.rg-before { background: #5a5a52; }
+.rg-after { background: var(--lime); }
+.rg-val { color: var(--text); text-align: right; letter-spacing: 0.02em; }
 .project-index {
   font-family: var(--mono);
   font-size: 0.8rem;
