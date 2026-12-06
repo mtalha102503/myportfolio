@@ -110,6 +110,9 @@ img { max-width: 100%; display: block; }
   border-bottom: 1px solid var(--line);
 }
 .wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
   font-family: var(--display);
   font-weight: 800;
   font-size: 1.15rem;
@@ -117,6 +120,8 @@ img { max-width: 100%; display: block; }
   text-transform: uppercase;
   white-space: nowrap;
 }
+.logo-mark { display: inline-flex; }
+.logo-mark svg { display: block; width: 30px; height: 30px; }
 .lime-dot { color: var(--lime); }
 .nav-links { display: flex; gap: 2rem; }
 .nav-links a {
