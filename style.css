@@ -539,6 +539,14 @@ a.project-visual:hover { transform: scale(0.985); }
   justify-content: center;
   gap: 1rem;
 }
+.about-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 20px;
+  display: block;
+}
 .portrait-mono {
   font-family: var(--display);
   font-weight: 800;

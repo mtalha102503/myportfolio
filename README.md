@@ -28,8 +28,12 @@ or education section.
 
 All figures on the page are verified from Bilal Iqbal's LinkedIn profile and
 published case posts (Google Ads: £930,712+ conversion value at 9.59x ROAS;
-UK SEO: purchases up 23.1% in 28 days). The testimonial is summarised from a
-LinkedIn recommendation received in May 2026. Placeholder / dummy content is
-used for the third project (Shopify rebuild), the portrait block, and project
-visuals — replace with real screenshots, brand names, and a photo when they
-arrive. No client names or results have been invented.
+UK SEO: purchases up 23.1% in 28 days; Game Over Store: sales up from £2k to
+£11k per month after single product page CRO + Klaviyo). The testimonial is
+summarised from a LinkedIn recommendation received in May 2026. The portrait
+photo is Bilal's LinkedIn profile photo, embedded in `index.html` as a base64
+data URI (the GitHub connector cannot push binary files, so the photo is kept
+in the page itself; the source file `portrait.jpg` is kept locally). Placeholder
+/ dummy content remains only for the UK SEO and Google Ads project visuals
+(screenshots) — replace with real screenshots when they arrive. No client
+names or results have been invented.
