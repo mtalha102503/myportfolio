@@ -361,6 +361,24 @@ a.project-visual:hover { transform: scale(0.985); }
   background: var(--surface);
   border: 2px dashed #33332f;
 }
+.project-shot {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  z-index: 0;
+}
+.project-visual.has-shot { min-height: clamp(300px, 30vw, 380px); }
+.project-visual.has-shot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 10, 10, 0.72) 0%, rgba(10, 10, 10, 0.22) 42%, rgba(10, 10, 10, 0.78) 100%);
+  z-index: 0;
+}
+.project-visual.has-shot > span { position: relative; z-index: 1; }
 .project-index {
   font-family: var(--mono);
   font-size: 0.8rem;
