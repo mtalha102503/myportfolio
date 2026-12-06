@@ -9,22 +9,27 @@ Professional single-page portfolio for **Bilal Iqbal** — Shopify SEO & CRO spe
 
 ## Files
 
-- `index.html` — the portfolio page (hero, about, results, case studies, services, experience, testimonials, process, FAQ, contact)
-- `style.css` — all styling (mobile-responsive)
-- `script.js` — mobile menu + scroll-reveal animations
+- `index.html` — the portfolio page (hero, marquee, selected work, results, services, about, testimonial, contact)
+- `style.css` — all styling (dark + lime, mobile-responsive)
+- `script.js` — mobile menu, scroll-reveal, count-up numbers, Lenis smooth scroll + GSAP hero intro (progressive enhancement)
 
 ## View it live
 
-Live on Vercel (project `myportfolio`, team `sulrha`) — the deployment URL is
-confirmed after each deploy. Also publishable via GitHub Pages from `main` /
-root if ever needed: `https://mtalha102503.github.io/myportfolio/`.
+Live on Vercel: `https://bilaliqbal.vercel.app` (project `bilaliqbal`, team `sulrha`).
+Also publishable via GitHub Pages from `main` / root if ever needed:
+`https://mtalha102503.github.io/myportfolio/`.
 
 ## Content notes
 
+Redesigned 2026-12-06 from Awwwards-winning portfolio patterns: giant statement
+hero, kinetic count-up numbers, visual-led selected work, numbered services
+index, one big testimonial, giant contact CTA. No CV-style timeline, skill chips,
+or education section.
+
 All figures on the page are verified from Bilal Iqbal's LinkedIn profile and
 published case posts (Google Ads: £930,712+ conversion value at 9.59x ROAS;
-UK SEO: purchases up 23.1% in 28 days). No client names, testimonials, or
-results have been invented — recommendations are summarised from the two
-LinkedIn recommendations received in May 2026. Case-study cards, one FAQ
-answers, and one testimonial slot are marked placeholders — fill them in when
-the details arrive.
+UK SEO: purchases up 23.1% in 28 days). The testimonial is summarised from a
+LinkedIn recommendation received in May 2026. Placeholder / dummy content is
+used for the third project (Shopify rebuild), the portrait block, and project
+visuals — replace with real screenshots, brand names, and a photo when they
+arrive. No client names or results have been invented.
