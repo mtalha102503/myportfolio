@@ -370,7 +370,7 @@ a.project-visual:hover { transform: scale(0.985); }
   object-position: center;
   z-index: 0;
 }
-.project-visual.has-shot { min-height: clamp(300px, 30vw, 380px); }
+.project-visual.has-shot { min-height: clamp(300px, 30vw, 380px); background: #0a0a0a; }
 .project-visual.has-shot::after { display: none; }
 .project-visual.has-shot .project-big { display: none; }
 .project-visual.has-shot > .project-index,
